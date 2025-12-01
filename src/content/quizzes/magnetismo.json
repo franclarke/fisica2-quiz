@@ -1,0 +1,127 @@
+{
+    "title": "Magnetismo",
+    "topicSlug": "magnetismo",
+    "questions": [
+        {
+            "id": "q-c10-1",
+            "text": "¿Cuánto trabajo realiza la fuerza magnética sobre una partícula cargada en movimiento?",
+            "options": [
+                "Depende de la velocidad",
+                "Cero",
+                "Positivo si acelera",
+                "Negativo si frena"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c10-2",
+            "text": "¿Cuál es la dirección de la fuerza magnética sobre una carga positiva?",
+            "options": [
+                "Paralela al campo magnético",
+                "Paralela a la velocidad",
+                "Perpendicular al plano formado por v y B",
+                "Opuesta al campo magnético"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c10-3",
+            "text": "Si una partícula entra perpendicularmente a un campo magnético uniforme, ¿qué trayectoria describe?",
+            "options": [
+                "Una línea recta",
+                "Una parábola",
+                "Una circunferencia",
+                "Una elipse"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c10-4",
+            "text": "En un selector de velocidades, ¿cuál es la condición para que la partícula no se desvíe?",
+            "options": [
+                "v = E * B",
+                "v = E / B",
+                "v = B / E",
+                "v = q * E"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c10-5",
+            "text": "¿De qué depende la frecuencia ciclotrón de una partícula en un campo magnético?",
+            "options": [
+                "De su velocidad",
+                "Del radio de la órbita",
+                "De la relación carga/masa y el campo B",
+                "Solo de la masa"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c10-6",
+            "text": "Si se duplica la velocidad de una partícula cargada que entra perpendicular a un campo B, ¿qué pasa con el radio de su trayectoria?",
+            "options": [
+                "Se reduce a la mitad",
+                "Se mantiene igual",
+                "Se duplica",
+                "Se cuadruplica"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c10-7",
+            "text": "Si un electrón se mueve hacia el norte y el campo magnético apunta hacia el este, ¿hacia dónde es la fuerza magnética?",
+            "options": [
+                "Hacia arriba (saliendo de la tierra)",
+                "Hacia abajo (entrando a la tierra)",
+                "Hacia el oeste",
+                "Hacia el sur"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c10-8",
+            "text": "¿Qué sucede con la energía cinética de una partícula cargada que se mueve en un campo magnético estático?",
+            "options": [
+                "Aumenta continuamente",
+                "Disminuye continuamente",
+                "Permanece constante",
+                "Oscila"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c10-9-mastery",
+            "text": "En una 'botella magnética' donde el campo es más intenso en los extremos que en el centro, ¿qué fuerza hace que las partículas reboten en los extremos?",
+            "options": [
+                "Una componente de la fuerza magnética paralela a las líneas de campo",
+                "La fuerza eléctrica inducida",
+                "La fuerza de gravedad",
+                "La fuerza centrífuga"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c10-10-mastery",
+            "text": "En un selector de velocidades con campos cruzados E y B, si una partícula entra con velocidad v > E/B, ¿hacia dónde se desviará (asumiendo q > 0)?",
+            "options": [
+                "Hacia la dirección de la fuerza eléctrica",
+                "Hacia la dirección de la fuerza magnética",
+                "No se desvía",
+                "Se detiene"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c10-11-mastery",
+            "text": "Si el campo magnético varía con el tiempo, ¿el trabajo realizado por la fuerza magnética sobre una carga puntual sigue siendo cero?",
+            "options": [
+                "Sí, porque la fuerza magnética es siempre perpendicular a la velocidad",
+                "No, porque se induce un campo eléctrico que sí realiza trabajo",
+                "Sí, pero solo si la carga no se mueve",
+                "No, la fuerza magnética misma realiza trabajo en este caso"
+            ],
+            "correctAnswer": 0
+        }
+    ]
+}

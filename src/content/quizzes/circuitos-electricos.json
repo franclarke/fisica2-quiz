@@ -1,0 +1,149 @@
+{
+    "title": "Circuitos Eléctricos",
+    "topicSlug": "circuitos-electricos",
+    "questions": [
+        {
+            "id": "q-c8-1",
+            "text": "¿Qué efecto tiene la resistencia interna (r) de una batería sobre el voltaje en sus bornes?",
+            "options": [
+                "El voltaje en bornes es siempre igual a la fem",
+                "El voltaje en bornes es mayor que la fem",
+                "El voltaje en bornes es menor que la fem cuando circula corriente",
+                "No tiene ningún efecto"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c8-2",
+            "text": "¿Cuál es la expresión para la potencia disipada en un resistor?",
+            "options": [
+                "P = I / R",
+                "P = I² R",
+                "P = V / I",
+                "P = R / I²"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c8-3",
+            "text": "Para resistores conectados en serie, ¿qué magnitud es constante para todos?",
+            "options": [
+                "El voltaje",
+                "La corriente",
+                "La potencia",
+                "La resistencia"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c8-4",
+            "text": "¿Cómo se calcula la resistencia equivalente de dos resistores en paralelo?",
+            "options": [
+                "Req = R1 + R2",
+                "Req = R1 * R2",
+                "1/Req = 1/R1 + 1/R2",
+                "Req = R1 - R2"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c8-5",
+            "text": "Si agregamos más resistores en paralelo a un circuito, ¿qué pasa con la resistencia equivalente total?",
+            "options": [
+                "Aumenta",
+                "Disminuye",
+                "Se mantiene igual",
+                "Depende del voltaje"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c8-6",
+            "text": "Para medir una resistencia muy baja con instrumentos no ideales, ¿cuál es la configuración recomendada?",
+            "options": [
+                "Amperímetro en paralelo y voltímetro en serie",
+                "Amperímetro en serie y voltímetro en paralelo sobre la resistencia",
+                "Amperímetro en serie y voltímetro en paralelo sobre la fuente",
+                "Ambos en serie"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c8-7",
+            "text": "Al medir una resistencia con un voltímetro real (no ideal) conectado en paralelo, ¿cómo es el valor medido respecto al real?",
+            "options": [
+                "Mayor que el real",
+                "Menor que el real",
+                "Igual al real",
+                "Depende de la corriente"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c8-8",
+            "text": "Si una batería tiene una resistencia interna alta, ¿qué ocurre al aumentar la corriente que entrega?",
+            "options": [
+                "La tensión en bornes aumenta",
+                "La tensión en bornes disminuye significativamente",
+                "La fem disminuye",
+                "La potencia entregada siempre aumenta"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c8-9",
+            "text": "En un puente de Wheatstone desbalanceado por un cambio de temperatura en un termistor, ¿qué magnitud cambia?",
+            "options": [
+                "La fem de la fuente",
+                "La corriente total solamente",
+                "La diferencia de potencial entre los nodos centrales",
+                "La resistencia de los cables"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c8-10",
+            "text": "Si se tienen dos focos en paralelo conectados a una batería con resistencia interna y se desconecta uno, ¿qué pasa con el brillo del otro?",
+            "options": [
+                "Disminuye",
+                "Permanece igual",
+                "Aumenta",
+                "Se apaga"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c8-11-mastery",
+            "text": "Según el Teorema de Máxima Transferencia de Potencia, ¿cuándo entrega una fuente real la máxima potencia a una carga R?",
+            "options": [
+                "Cuando R es cero (cortocircuito)",
+                "Cuando R es infinita (circuito abierto)",
+                "Cuando R es igual a la resistencia interna r de la fuente",
+                "Cuando R es mucho mayor que r"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c8-12-mastery",
+            "text": "Si conectamos dos baterías reales idénticas en paralelo (misma fem y resistencia interna), ¿qué sucede con la resistencia interna equivalente del conjunto?",
+            "options": [
+                "Se duplica",
+                "Se reduce a la mitad",
+                "Se mantiene igual",
+                "Se hace cero"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c8-13-mastery",
+            "text": "En un divisor de voltaje formado por R1 y R2, si conectamos una carga RL en paralelo con R2, ¿qué sucede con el voltaje de salida Vout?",
+            "options": [
+                "Aumenta",
+                "Disminuye (efecto de carga)",
+                "Permanece igual",
+                "Se vuelve cero"
+            ],
+            "correctAnswer": 1
+        }
+    ]
+}

@@ -1,0 +1,105 @@
+{
+    "title": "Primera Ley de la Termodinámica",
+    "topicSlug": "primera-ley-de-la-termodinamica",
+    "questions": [
+        {
+            "id": "q-c18-1",
+            "text": "¿Qué representa la Primera Ley de la Termodinámica?",
+            "options": [
+                "Conservación del momento",
+                "Conservación de la energía",
+                "Aumento de la entropía",
+                "Equilibrio térmico"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c18-2",
+            "text": "¿Cómo se define el calor específico?",
+            "options": [
+                "Calor para fundir 1 kg de sustancia",
+                "Calor para elevar 1 kg de sustancia en 1 °C",
+                "Calor para evaporar 1 kg de sustancia",
+                "Energía interna total"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c18-3",
+            "text": "¿Qué sucede con la temperatura de una sustancia pura durante un cambio de fase?",
+            "options": [
+                "Aumenta",
+                "Disminuye",
+                "Permanece constante",
+                "Fluctúa"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c18-4",
+            "text": "En la convención usual, ¿cuándo es positivo el trabajo W?",
+            "options": [
+                "Cuando se realiza trabajo SOBRE el sistema (compresión)",
+                "Cuando el sistema realiza trabajo (expansión)",
+                "Cuando no hay cambio de volumen",
+                "Cuando el sistema se enfría"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c18-5",
+            "text": "¿Qué es el calor latente?",
+            "options": [
+                "Calor sensible",
+                "Energía para cambiar de fase sin cambio de temperatura",
+                "Energía cinética promedio",
+                "Trabajo adiabático"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c18-6",
+            "text": "En un proceso adiabático, ¿cuál es el valor del calor Q?",
+            "options": [
+                "Q > 0",
+                "Q < 0",
+                "Q = 0",
+                "Q = W"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c18-7",
+            "text": "¿Es posible añadir calor a un gas sin que aumente su temperatura?",
+            "options": [
+                "No, siempre aumenta",
+                "Sí, si el gas realiza un trabajo equivalente (expansión isotérmica)",
+                "Sí, si se comprime",
+                "No, viola la primera ley"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c18-8",
+            "text": "¿Qué ocurre con el punto de ebullición del agua si disminuye la presión atmosférica?",
+            "options": [
+                "Aumenta",
+                "Disminuye",
+                "Permanece igual",
+                "Depende del volumen"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c18-9",
+            "text": "¿Qué diferencia hay entre un gas ideal y uno real en un diagrama PV?",
+            "options": [
+                "Ninguna",
+                "El gas real puede licuarse (zona de condensación)",
+                "El gas ideal se licua a alta presión",
+                "El gas real sigue PV=nRT siempre"
+            ],
+            "correctAnswer": 1
+        }
+    ]
+}

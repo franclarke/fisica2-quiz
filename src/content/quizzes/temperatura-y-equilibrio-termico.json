@@ -1,0 +1,94 @@
+{
+    "title": "Temperatura y Equilibrio Térmico",
+    "topicSlug": "temperatura-y-equilibrio-termico",
+    "questions": [
+        {
+            "id": "q-c17-1",
+            "text": "¿Qué establece la Ley Cero de la Termodinámica?",
+            "options": [
+                "La conservación de la energía",
+                "El concepto de equilibrio térmico y temperatura",
+                "El aumento de la entropía",
+                "El cero absoluto es inalcanzable"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c17-2",
+            "text": "¿Cuál es la relación entre la escala Kelvin y Celsius?",
+            "options": [
+                "K = C + 100",
+                "K = C + 273.15",
+                "K = 9/5 C + 32",
+                "K = C"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c17-3",
+            "text": "¿A qué temperatura alcanza el agua su máxima densidad?",
+            "options": [
+                "0 °C",
+                "4 °C",
+                "100 °C",
+                "-4 °C"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c17-4",
+            "text": "¿Cuál es el valor aproximado del cero absoluto en grados Celsius?",
+            "options": [
+                "0 °C",
+                "-100 °C",
+                "-273.15 °C",
+                "-459 °C"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c17-5",
+            "text": "Si el coeficiente de expansión lineal es α, ¿cuál es aproximadamente el coeficiente de expansión volumétrica β?",
+            "options": [
+                "β = α",
+                "β = 2α",
+                "β = 3α",
+                "β = α²"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c17-6",
+            "text": "Si se calienta una placa metálica con un orificio en el centro, ¿qué le sucede al orificio?",
+            "options": [
+                "Se achica",
+                "Se agranda",
+                "Permanece igual",
+                "Se deforma"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c17-7",
+            "text": "¿Por qué el hielo flota en el agua?",
+            "options": [
+                "Porque es más denso que el agua líquida",
+                "Porque es menos denso que el agua líquida",
+                "Porque tiene más aire",
+                "Por la tensión superficial"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c17-8",
+            "text": "En un termómetro bimetálico, ¿hacia dónde se curva la tira al calentarse?",
+            "options": [
+                "Hacia el lado del metal con mayor coeficiente de expansión",
+                "Hacia el lado del metal con menor coeficiente de expansión",
+                "No se curva",
+                "Se retuerce"
+            ],
+            "correctAnswer": 1
+        }
+    ]
+}

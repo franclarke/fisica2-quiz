@@ -1,0 +1,127 @@
+{
+    "title": "Fuerza Magnética y Momento de Torsión",
+    "topicSlug": "fuerza-magnetica-y-momento-de-torsion",
+    "questions": [
+        {
+            "id": "q-c11-1",
+            "text": "¿Cuál es la expresión para la fuerza magnética sobre un conductor recto de longitud L?",
+            "options": [
+                "F = I (L · B)",
+                "F = I (L x B)",
+                "F = q (v x B)",
+                "F = B / (I L)"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c11-2",
+            "text": "¿Cómo se define el momento dipolar magnético (μ) de una espira?",
+            "options": [
+                "μ = I / A",
+                "μ = I A",
+                "μ = B A",
+                "μ = I B"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c11-3",
+            "text": "¿Cuál es la fórmula del torque magnético sobre una espira?",
+            "options": [
+                "τ = μ · B",
+                "τ = μ x B",
+                "τ = I (L x B)",
+                "τ = μ B cos(θ)"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c11-4",
+            "text": "¿Cuándo es máximo el torque sobre una espira de corriente?",
+            "options": [
+                "Cuando μ es paralelo a B",
+                "Cuando μ es perpendicular a B",
+                "Cuando la corriente es cero",
+                "Cuando el área es mínima"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c11-5",
+            "text": "¿Cuál es la fuerza neta sobre una espira cerrada de corriente en un campo magnético uniforme?",
+            "options": [
+                "I L B",
+                "μ x B",
+                "Cero",
+                "Infinita"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c11-6",
+            "text": "Si el momento dipolar magnético μ está alineado con el campo B, ¿en qué estado se encuentra la espira?",
+            "options": [
+                "Equilibrio inestable",
+                "Equilibrio estable",
+                "Torque máximo",
+                "Fuerza máxima"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c11-7",
+            "text": "¿Qué función cumple el conmutador en un motor de corriente continua?",
+            "options": [
+                "Aumentar la corriente",
+                "Invertir la corriente cada media vuelta para mantener el torque",
+                "Generar el campo magnético",
+                "Frenar el motor"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c11-8",
+            "text": "Dos espiras paralelas con corrientes en el mismo sentido:",
+            "options": [
+                "Se repelen",
+                "Se atraen",
+                "No interactúan",
+                "Giran en sentidos opuestos"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c11-9-mastery",
+            "text": "Si una espira de corriente se coloca en un campo magnético NO uniforme, ¿cuál es la fuerza neta sobre ella?",
+            "options": [
+                "Cero, siempre",
+                "Distinta de cero, dirigida hacia donde el campo es más intenso (si μ y B son paralelos)",
+                "Distinta de cero, dirigida hacia donde el campo es más débil (si μ y B son paralelos)",
+                "Solo hay torque, no fuerza neta"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c11-10-mastery",
+            "text": "¿Cuál es la energía potencial mínima de un dipolo magnético en un campo B?",
+            "options": [
+                "U = 0",
+                "U = -μB (alineado)",
+                "U = +μB (anti-alineado)",
+                "U = μB/2"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c11-11-mastery",
+            "text": "Si tenemos una espira de forma irregular (no circular ni rectangular) en un plano, ¿cómo calculamos su momento magnético?",
+            "options": [
+                "No se puede definir",
+                "Es I multiplicado por el área encerrada por la curva",
+                "Es I multiplicado por el perímetro",
+                "Depende de la forma exacta del campo"
+            ],
+            "correctAnswer": 1
+        }
+    ]
+}

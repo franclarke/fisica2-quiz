@@ -1,0 +1,127 @@
+{
+    "title": "Efecto Hall y Ley de Biot–Savart",
+    "topicSlug": "efecto-hall-y-ley-de-biot-savart",
+    "questions": [
+        {
+            "id": "q-c12-1",
+            "text": "¿Qué fenómeno describe la aparición de un voltaje transversal en un conductor con corriente dentro de un campo magnético?",
+            "options": [
+                "Efecto Joule",
+                "Efecto Hall",
+                "Inducción de Faraday",
+                "Ley de Ohm"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c12-2",
+            "text": "¿Qué propiedad de los portadores de carga permite determinar el Efecto Hall?",
+            "options": [
+                "Su masa",
+                "Su signo y densidad",
+                "Su temperatura",
+                "Su espín"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c12-3",
+            "text": "Según la Ley de Biot-Savart, ¿cómo decae el campo magnético de un elemento de corriente con la distancia r?",
+            "options": [
+                "1/r",
+                "1/r²",
+                "1/r³",
+                "Es constante"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c12-4",
+            "text": "¿Cuál es la fuente del campo magnético?",
+            "options": [
+                "Cargas en reposo",
+                "Cargas en movimiento",
+                "Dipolos eléctricos",
+                "Masa"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c12-5",
+            "text": "¿Cuál es el valor de la permeabilidad magnética del vacío (μ0)?",
+            "options": [
+                "8.85 x 10^-12",
+                "4π x 10^-7 T·m/A",
+                "9 x 10^9",
+                "6.67 x 10^-11"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c12-6",
+            "text": "¿Qué son las bobinas de Helmholtz?",
+            "options": [
+                "Dos bobinas para generar un campo magnético uniforme",
+                "Bobinas para inducir alto voltaje",
+                "Resistencias variables",
+                "Sensores de temperatura"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c12-7",
+            "text": "En el equilibrio del efecto Hall, ¿qué fuerzas se igualan?",
+            "options": [
+                "Fuerza eléctrica y fuerza gravitatoria",
+                "Fuerza magnética y fuerza eléctrica",
+                "Fuerza magnética y fuerza centrípeta",
+                "Fuerza de fricción y fuerza eléctrica"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c12-8",
+            "text": "¿Para qué sirve medir el voltaje Hall en un material desconocido?",
+            "options": [
+                "Para medir su temperatura",
+                "Para determinar si es conductor tipo n o tipo p",
+                "Para medir su masa",
+                "Para medir su longitud"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c12-9-mastery",
+            "text": "Si los portadores de carga fueran positivos en lugar de electrones, ¿cómo cambiaría el voltaje Hall?",
+            "options": [
+                "No cambiaría",
+                "Cambiaría de signo (polaridad invertida)",
+                "Sería cero",
+                "Sería infinito"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c12-10-mastery",
+            "text": "Dos cargas puntuales q se mueven paralelas a la misma velocidad v. ¿Cómo es la fuerza magnética entre ellas comparada con la fuerza eléctrica?",
+            "options": [
+                "Mucho mayor",
+                "Igual",
+                "Mucho menor (factor v²/c²)",
+                "Cero"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c12-11-mastery",
+            "text": "¿Cómo se comporta el campo magnético en el eje de un anillo de corriente muy lejos del centro (z >> R)?",
+            "options": [
+                "Como 1/z (hilo infinito)",
+                "Como 1/z² (carga puntual)",
+                "Como 1/z³ (dipolo magnético)",
+                "Es constante"
+            ],
+            "correctAnswer": 2
+        }
+    ]
+}

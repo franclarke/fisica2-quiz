@@ -1,0 +1,138 @@
+{
+    "title": "Ley de Inducción de Faraday",
+    "topicSlug": "ley-de-induccion-de-faraday",
+    "questions": [
+        {
+            "id": "q-c14-1",
+            "text": "¿Qué establece la Ley de Faraday?",
+            "options": [
+                "La fem inducida es proporcional al cambio de flujo magnético",
+                "La corriente es proporcional al voltaje",
+                "El flujo magnético es siempre cero",
+                "La fuerza magnética es perpendicular a la velocidad"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c14-2",
+            "text": "¿Qué describe la Ley de Lenz?",
+            "options": [
+                "La magnitud de la fem inducida",
+                "La dirección de la corriente inducida",
+                "La fuerza entre dos corrientes",
+                "La resistencia de un material"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c14-3",
+            "text": "¿Cuál es la unidad del flujo magnético en el SI?",
+            "options": [
+                "Tesla",
+                "Weber",
+                "Gauss",
+                "Henry"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c14-4",
+            "text": "¿Qué genera un campo magnético variable en el tiempo según la forma diferencial de la ley de Faraday?",
+            "options": [
+                "Un campo eléctrico",
+                "Una carga eléctrica",
+                "Un monopolo magnético",
+                "Una corriente constante"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c14-5",
+            "text": "Si el flujo magnético a través de una espira es constante, ¿cuál es la fem inducida?",
+            "options": [
+                "Constante y positiva",
+                "Constante y negativa",
+                "Cero",
+                "Infinita"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c14-6",
+            "text": "Una espira rectangular entra a una región con campo magnético uniforme constante. ¿Cuándo se induce corriente?",
+            "options": [
+                "Solo mientras está entrando",
+                "Solo mientras está saliendo",
+                "Mientras entra y mientras sale",
+                "Todo el tiempo"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c14-7",
+            "text": "Si una barra conductora se mueve a velocidad constante v en un campo B, ¿qué tipo de fem se genera?",
+            "options": [
+                "Fem inducida por cambio de flujo",
+                "Fem por movimiento (motional emf)",
+                "Fem química",
+                "No se genera fem"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c14-8",
+            "text": "Para mover una barra conductora a velocidad constante en un campo magnético (generando corriente), ¿qué fuerza externa se requiere?",
+            "options": [
+                "Ninguna, se mueve por inercia",
+                "Una fuerza igual y opuesta a la fuerza magnética de frenado",
+                "Una fuerza perpendicular al movimiento",
+                "Una fuerza infinita"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c14-9",
+            "text": "Si una espira se mueve paralela a un cable recto infinito con corriente constante, ¿se induce corriente en la espira?",
+            "options": [
+                "Sí, porque hay campo magnético",
+                "No, porque el flujo magnético a través de la espira no cambia",
+                "Sí, por la ley de Lenz",
+                "Depende de la velocidad"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c14-10-mastery",
+            "text": "¿Qué característica fundamental distingue al campo eléctrico inducido por un campo magnético variable del campo electrostático?",
+            "options": [
+                "El campo inducido es conservativo",
+                "El campo inducido no es conservativo (su integral cerrada no es cero)",
+                "El campo inducido no ejerce fuerza sobre cargas",
+                "El campo inducido es siempre constante"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c14-11-mastery",
+            "text": "¿Qué son las corrientes de Foucault (Eddy currents) y qué efecto producen?",
+            "options": [
+                "Corrientes en superconductores que no disipan energía",
+                "Corrientes circulares inducidas en conductores masivos que disipan energía como calor",
+                "Corrientes que fluyen en el vacío",
+                "Corrientes que aumentan el flujo magnético indefinidamente"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c14-12-mastery",
+            "text": "En un Betatrón, ¿qué fuerza acelera a los electrones?",
+            "options": [
+                "La fuerza magnética de Lorentz",
+                "La fuerza eléctrica producida por el campo magnético variable",
+                "La fuerza gravitatoria",
+                "La fuerza nuclear fuerte"
+            ],
+            "correctAnswer": 1
+        }
+    ]
+}

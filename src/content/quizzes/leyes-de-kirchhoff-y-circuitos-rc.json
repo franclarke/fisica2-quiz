@@ -1,0 +1,127 @@
+{
+    "title": "Leyes de Kirchhoff y Circuitos RC",
+    "topicSlug": "leyes-de-kirchhoff-y-circuitos-rc",
+    "questions": [
+        {
+            "id": "q-c9-1",
+            "text": "¿Qué principio de conservación sustenta la Ley de las Mallas (o Espiras) de Kirchhoff?",
+            "options": [
+                "Conservación de la carga",
+                "Conservación de la energía",
+                "Conservación del momento",
+                "Conservación de la masa"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c9-2",
+            "text": "¿Qué principio de conservación sustenta la Ley de los Nodos de Kirchhoff?",
+            "options": [
+                "Conservación de la carga",
+                "Conservación de la energía",
+                "Conservación del momento angular",
+                "Ley de Ohm"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c9-3",
+            "text": "En un circuito RC serie en proceso de carga, ¿cómo se comporta el capacitor en el instante t=0 (justo al cerrar el interruptor)?",
+            "options": [
+                "Como un circuito abierto (resistencia infinita)",
+                "Como un cortocircuito (cable ideal)",
+                "Como una fuente de voltaje",
+                "Como un inductor"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c9-4",
+            "text": "En un circuito RC serie, ¿cómo se comporta el capacitor después de mucho tiempo (t → ∞)?",
+            "options": [
+                "Como un circuito abierto (corriente cero)",
+                "Como un cortocircuito",
+                "Como una resistencia R",
+                "Oscila"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c9-5",
+            "text": "¿Qué porcentaje de la carga máxima tiene el capacitor al cabo de una constante de tiempo τ = RC?",
+            "options": [
+                "50%",
+                "63.2%",
+                "36.8%",
+                "99%"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c9-6",
+            "text": "Durante la carga de un capacitor, ¿qué pasa con la diferencia de potencial en la resistencia?",
+            "options": [
+                "Aumenta exponencialmente",
+                "Disminuye exponencialmente",
+                "Permanece constante",
+                "Es cero"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c9-7",
+            "text": "Si se duplica la resistencia R en un circuito RC de descarga, ¿qué pasa con el tiempo necesario para descargarse?",
+            "options": [
+                "Se reduce a la mitad",
+                "Se duplica",
+                "No cambia",
+                "Se cuadruplica"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c9-8",
+            "text": "¿Qué fracción de la energía entregada por la batería se almacena en el capacitor durante la carga completa (partiendo de cero)?",
+            "options": [
+                "100%",
+                "50% (la otra mitad se disipa en la resistencia)",
+                "0%",
+                "Depende de R"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c9-9-mastery",
+            "text": "Si se carga un capacitor C con una batería V a través de una resistencia R, ¿cuánta energía total suministra la batería durante el proceso completo?",
+            "options": [
+                "1/2 CV²",
+                "CV²",
+                "2 CV²",
+                "Depende de R"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c9-10-mastery",
+            "text": "En un circuito complejo con múltiples resistencias y un solo capacitor, ¿cuál es la resistencia 'R' que se usa para calcular la constante de tiempo τ = RC?",
+            "options": [
+                "La suma de todas las resistencias",
+                "La resistencia más cercana al capacitor",
+                "La resistencia equivalente de Thevenin vista desde los terminales del capacitor",
+                "La resistencia en paralelo con la fuente"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c9-11-mastery",
+            "text": "Si se conectan dos capacitores cargados en paralelo (positivo con positivo), ¿qué sucede con la energía total almacenada en comparación con la suma de las energías iniciales?",
+            "options": [
+                "Se conserva (es igual)",
+                "Disminuye (se pierde energía en la redistribución de carga)",
+                "Aumenta",
+                "Se hace cero"
+            ],
+            "correctAnswer": 1
+        }
+    ]
+}

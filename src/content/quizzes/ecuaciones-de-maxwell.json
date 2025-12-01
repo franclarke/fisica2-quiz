@@ -1,0 +1,127 @@
+{
+    "title": "Ecuaciones de Maxwell",
+    "topicSlug": "ecuaciones-de-maxwell",
+    "questions": [
+        {
+            "id": "q-c16-1",
+            "text": "¿Qué término añadió Maxwell a la Ley de Ampère para corregirla?",
+            "options": [
+                "Corriente de conducción",
+                "Corriente de desplazamiento",
+                "Carga magnética",
+                "Fuerza de Lorentz"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c16-2",
+            "text": "¿Qué origina la corriente de desplazamiento?",
+            "options": [
+                "El movimiento de cargas reales",
+                "La variación temporal del campo eléctrico",
+                "La variación temporal del campo magnético",
+                "La resistencia del vacío"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c16-3",
+            "text": "¿Qué implica que la divergencia de B sea siempre cero (∇·B = 0)?",
+            "options": [
+                "Que no existen cargas eléctricas aisladas",
+                "Que no existen monopolos magnéticos (las líneas de campo son cerradas)",
+                "Que el campo magnético es conservativo",
+                "Que la luz es una onda"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c16-4",
+            "text": "En una onda electromagnética en el vacío, ¿cómo son los vectores E y B?",
+            "options": [
+                "Paralelos entre sí",
+                "Perpendiculares entre sí y a la dirección de propagación",
+                "Perpendiculares entre sí pero paralelos a la propagación",
+                "Independientes"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c16-5",
+            "text": "¿Qué representa el Vector de Poynting S?",
+            "options": [
+                "La dirección del campo eléctrico",
+                "El flujo de energía por unidad de área y tiempo",
+                "La fuerza sobre una carga",
+                "La densidad de corriente"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c16-6",
+            "text": "¿Cuál es la fuente de un campo eléctrico inducido según la Ley de Faraday?",
+            "options": [
+                "Una carga estática",
+                "Un campo magnético variable en el tiempo",
+                "Una corriente constante",
+                "Un dipolo eléctrico"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c16-7",
+            "text": "Si se duplica la frecuencia de una onda electromagnética en el vacío, ¿qué pasa con su velocidad de propagación?",
+            "options": [
+                "Se duplica",
+                "Se reduce a la mitad",
+                "Permanece constante (c)",
+                "Depende de la amplitud"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c16-8",
+            "text": "¿Qué ecuación predice que la luz es una onda electromagnética?",
+            "options": [
+                "Ley de Coulomb",
+                "Ley de Ohm",
+                "Las ecuaciones de Maxwell combinadas (ecuación de onda)",
+                "Ley de Biot-Savart"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c16-9-mastery",
+            "text": "¿Cuál es el valor aproximado de la impedancia característica del vacío?",
+            "options": [
+                "50 Ohms",
+                "377 Ohms",
+                "0 Ohms",
+                "Infinita"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c16-10-mastery",
+            "text": "Si una onda electromagnética incide sobre una superficie perfectamente absorbente, ¿cuánta presión de radiación ejerce comparada con una superficie perfectamente reflectante?",
+            "options": [
+                "El doble",
+                "La mitad",
+                "La misma",
+                "Cero"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c16-11-mastery",
+            "text": "¿Qué define la polarización de una onda electromagnética?",
+            "options": [
+                "La dirección de propagación",
+                "La dirección de oscilación del campo eléctrico",
+                "La dirección de oscilación del campo magnético",
+                "La frecuencia de la onda"
+            ],
+            "correctAnswer": 1
+        }
+    ]
+}

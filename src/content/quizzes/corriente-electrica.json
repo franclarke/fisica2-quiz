@@ -1,0 +1,127 @@
+{
+    "title": "Corriente Eléctrica",
+    "topicSlug": "corriente-electrica",
+    "questions": [
+        {
+            "id": "q-c7-1",
+            "text": "¿Qué representa la velocidad de arrastre (drift velocity) de los electrones en un conductor?",
+            "options": [
+                "La velocidad de la luz",
+                "La velocidad promedio del movimiento neto de las cargas",
+                "La velocidad térmica aleatoria de los electrones",
+                "La velocidad de propagación del campo eléctrico"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c7-2",
+            "text": "Si se duplica el área transversal de un cable manteniendo la misma corriente, ¿qué sucede con la densidad de corriente J?",
+            "options": [
+                "Se duplica",
+                "Se reduce a la mitad",
+                "Permanece igual",
+                "Se cuadruplica"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c7-3",
+            "text": "¿Cuál es la relación vectorial correcta entre la densidad de corriente J y el campo eléctrico E en un conductor óhmico?",
+            "options": [
+                "J = E / σ",
+                "J = σ E",
+                "J = ρ E",
+                "J = E x B"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c7-4",
+            "text": "Si la temperatura de un conductor metálico aumenta, ¿qué sucede generalmente con su resistividad?",
+            "options": [
+                "Aumenta",
+                "Disminuye",
+                "Permanece constante",
+                "Se vuelve cero"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c7-5",
+            "text": "¿Por qué la luz se enciende casi instantáneamente al accionar el interruptor, si la velocidad de arrastre es muy lenta?",
+            "options": [
+                "Porque los electrones viajan a la velocidad de la luz",
+                "Porque el campo eléctrico se establece a una velocidad cercana a la de la luz",
+                "Porque el interruptor está cerca de la bombilla",
+                "Porque los electrones ya están en la bombilla"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c7-6",
+            "text": "En el modelo microscópico, si se duplica la densidad de portadores n manteniendo v_d y A constantes, ¿qué pasa con la corriente I?",
+            "options": [
+                "Se duplica",
+                "Se reduce a la mitad",
+                "No cambia",
+                "Se cuadruplica"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c7-7",
+            "text": "¿Qué unidad tiene el coeficiente de temperatura de la resistividad (α)?",
+            "options": [
+                "Ohms",
+                "Voltios",
+                "1 / °C",
+                "Metros"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c7-8",
+            "text": "Si un alambre se estira hasta duplicar su longitud manteniendo su volumen constante (el área se reduce a la mitad), ¿cómo cambia su resistencia?",
+            "options": [
+                "Se duplica",
+                "Se cuadruplica",
+                "Se mantiene igual",
+                "Se reduce a la mitad"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c7-9-mastery",
+            "text": "¿Cómo se comporta la resistividad de un semiconductor puro al aumentar la temperatura?",
+            "options": [
+                "Aumenta linealmente como en los metales",
+                "Disminuye debido al aumento en la densidad de portadores de carga",
+                "Permanece constante",
+                "Aumenta exponencialmente"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c7-10-mastery",
+            "text": "En un conductor no uniforme donde el área transversal disminuye a la mitad, ¿cómo cambia la velocidad de arrastre asumiendo corriente constante?",
+            "options": [
+                "Se reduce a la mitad",
+                "Se mantiene constante",
+                "Se duplica",
+                "Se cuadruplica"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c7-11-mastery",
+            "text": "¿Qué caracteriza a un material 'no óhmico' en su gráfica I vs V?",
+            "options": [
+                "Es una línea recta que pasa por el origen",
+                "Es una línea horizontal",
+                "No es lineal (la resistencia varía con el voltaje/corriente)",
+                "La corriente es siempre cero"
+            ],
+            "correctAnswer": 2
+        }
+    ]
+}

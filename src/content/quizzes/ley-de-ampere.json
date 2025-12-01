@@ -1,0 +1,116 @@
+{
+    "title": "Ley de Ampère",
+    "topicSlug": "ley-de-ampere",
+    "questions": [
+        {
+            "id": "q-c13-1",
+            "text": "¿Qué tipo de fuerza existe entre dos cables paralelos que transportan corriente en el MISMO sentido?",
+            "options": [
+                "Repulsión",
+                "Atracción",
+                "Nula",
+                "Rotacional"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c13-2",
+            "text": "¿Qué tipo de fuerza existe entre dos cables paralelos que transportan corriente en sentidos OPUESTOS?",
+            "options": [
+                "Repulsión",
+                "Atracción",
+                "Nula",
+                "Rotacional"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c13-3",
+            "text": "¿Qué establece la Ley de Ampère?",
+            "options": [
+                "La integral de B·dl es igual a μ0 * I_encerrada",
+                "El flujo magnético es cero",
+                "La fem inducida es proporcional al cambio de flujo",
+                "F = qv x B"
+            ],
+            "correctAnswer": 0
+        },
+        {
+            "id": "q-c13-4",
+            "text": "¿Para qué es especialmente útil la Ley de Ampère?",
+            "options": [
+                "Para calcular fuerzas entre cargas",
+                "Para calcular campos magnéticos en configuraciones simétricas",
+                "Para calcular la resistencia",
+                "Para medir voltaje"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c13-5",
+            "text": "Si una trayectoria cerrada no encierra ninguna corriente neta, ¿cuánto vale la integral de línea de B?",
+            "options": [
+                "Infinito",
+                "μ0",
+                "Cero",
+                "Depende del radio"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c13-6",
+            "text": "Si se tienen dos trayectorias cerradas diferentes que encierran la misma corriente neta, ¿cómo son sus integrales de Ampère?",
+            "options": [
+                "Diferentes",
+                "Iguales",
+                "Cero ambas",
+                "Dependen de la forma"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c13-7",
+            "text": "¿Cómo se puede aumentar el campo magnético en el interior de un solenoide ideal?",
+            "options": [
+                "Aumentando el radio",
+                "Aumentando la longitud manteniendo el número de vueltas",
+                "Agregando otra capa de espiras (aumentando n)",
+                "Disminuyendo la corriente"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c13-8-mastery",
+            "text": "¿Cómo varía el campo magnético B en el interior de un alambre cilíndrico grueso que transporta una corriente uniforme?",
+            "options": [
+                "Es cero",
+                "Es constante",
+                "Aumenta linealmente con la distancia al centro (r)",
+                "Disminuye como 1/r"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c13-9-mastery",
+            "text": "¿Por qué la Ley de Ampère original falla en un circuito con un capacitor cargándose?",
+            "options": [
+                "Porque la corriente no es constante",
+                "Porque no considera la 'corriente de desplazamiento' entre las placas",
+                "Porque el campo magnético es cero",
+                "Porque la resistencia es infinita"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c13-10-mastery",
+            "text": "En un toroide ideal, ¿dónde es más intenso el campo magnético?",
+            "options": [
+                "En el centro del toroide (r = 0)",
+                "En el borde interior de las espiras (radio menor)",
+                "En el borde exterior de las espiras (radio mayor)",
+                "Es uniforme en todo el interior"
+            ],
+            "correctAnswer": 1
+        }
+    ]
+}

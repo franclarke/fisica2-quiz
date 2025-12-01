@@ -1,0 +1,105 @@
+{
+    "title": "Transferencia de Energía Térmica",
+    "topicSlug": "transferencia-de-energia-termica",
+    "questions": [
+        {
+            "id": "q-c19-1",
+            "text": "¿Cuál es el mecanismo principal de transferencia de calor en sólidos?",
+            "options": [
+                "Convección",
+                "Conducción",
+                "Radiación",
+                "Evaporación"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c19-2",
+            "text": "¿De qué depende la potencia radiada por un cuerpo según la ley de Stefan-Boltzmann?",
+            "options": [
+                "Linealmente de la temperatura",
+                "Del cuadrado de la temperatura",
+                "De la cuarta potencia de la temperatura absoluta",
+                "Inversamente a la temperatura"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c19-3",
+            "text": "¿Qué mecanismo de transferencia de calor no requiere un medio material?",
+            "options": [
+                "Conducción",
+                "Convección",
+                "Radiación",
+                "Difusión"
+            ],
+            "correctAnswer": 2
+        },
+        {
+            "id": "q-c19-4",
+            "text": "¿Por qué el vacío en un termo es un buen aislante?",
+            "options": [
+                "Porque tiene baja conductividad térmica",
+                "Porque elimina la conducción y la convección",
+                "Porque refleja la radiación",
+                "Porque enfría las paredes"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c19-5",
+            "text": "¿Qué es la convección natural?",
+            "options": [
+                "Movimiento de fluido forzado por una bomba",
+                "Movimiento de fluido debido a diferencias de densidad por temperatura",
+                "Transferencia de calor por contacto directo",
+                "Emisión de luz visible"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c19-6",
+            "text": "Según la Ley de Enfriamiento de Newton, ¿de qué depende la velocidad de enfriamiento?",
+            "options": [
+                "De la temperatura absoluta del cuerpo",
+                "De la diferencia de temperatura entre el cuerpo y el ambiente",
+                "De la masa del cuerpo solamente",
+                "Del tiempo transcurrido"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c19-7",
+            "text": "¿Por qué se siente más calor en un día húmedo que en uno seco a la misma temperatura?",
+            "options": [
+                "El aire húmedo es más caliente",
+                "La alta humedad dificulta la evaporación del sudor, impidiendo el enfriamiento",
+                "El agua en el aire conduce mejor el calor hacia el cuerpo",
+                "La presión es mayor"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c19-8",
+            "text": "¿Qué efecto tienen las cortinas pesadas en el aislamiento térmico de una ventana?",
+            "options": [
+                "Ninguno, son decorativas",
+                "Atrapan una capa de aire estático que actúa como aislante",
+                "Generan calor por fricción",
+                "Reflejan toda la radiación"
+            ],
+            "correctAnswer": 1
+        },
+        {
+            "id": "q-c19-9",
+            "text": "¿Por qué una aguja metálica insertada en una papa acelera su cocción?",
+            "options": [
+                "Porque el metal se calienta más que el horno",
+                "Porque conduce el calor hacia el interior de la papa",
+                "Porque rompe la estructura de la papa",
+                "Porque atrae microondas"
+            ],
+            "correctAnswer": 1
+        }
+    ]
+}
